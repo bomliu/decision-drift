@@ -1,18 +1,18 @@
 {
  "last_run": {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "run": "daily",
   "status": "ok",
-  "finished_at": "2026-11-28T10:32:03.400Z"
+  "finished_at": "2026-11-29T10:30:05.567Z"
  },
  "schedule": "daily at 10:17 UTC",
  "models": 40,
- "requests": 16087,
- "errors": 71,
+ "requests": 15408,
+ "errors": 76,
  "models_with_errors": [
   "antdigital/lingdt-decision-fast-1.0:free",
   "cloudflare/clairic"
  ],
- "run_cost_usd": 0.5885347150019276,
- "key_usage_usd": 47.603375458
+ "run_cost_usd": 0.5545516650019277,
+ "key_usage_usd": 48.380175882
 }
