@@ -1,19 +1,18 @@
 {
  "last_run": {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "run": "daily",
   "status": "ok",
-  "finished_at": "2026-11-30T10:29:44.917Z"
+  "finished_at": "2026-12-01T10:41:46.103Z"
  },
  "schedule": "daily at 10:17 UTC",
- "models": 40,
- "requests": 15090,
- "errors": 130,
+ "models": 41,
+ "requests": 16275,
+ "errors": 78,
  "models_with_errors": [
-  "antdigital/lingdt-decision-fast-1.0:free",
   "baseten/groundhog-1",
   "cloudflare/clairic"
  ],
- "run_cost_usd": 0.5464570050019275,
- "key_usage_usd": 49.150079441
+ "run_cost_usd": 0.5666040180019276,
+ "key_usage_usd": 49.942686285
 }
