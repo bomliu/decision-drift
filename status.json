@@ -1,18 +1,17 @@
 {
  "last_run": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "run": "daily",
   "status": "ok",
-  "finished_at": "2026-12-01T10:41:46.103Z"
+  "finished_at": "2026-12-02T10:44:16.209Z"
  },
  "schedule": "daily at 10:17 UTC",
  "models": 41,
  "requests": 16275,
- "errors": 78,
+ "errors": 27,
  "models_with_errors": [
-  "baseten/groundhog-1",
   "cloudflare/clairic"
  ],
- "run_cost_usd": 0.5666040180019276,
- "key_usage_usd": 49.942686285
+ "run_cost_usd": 0.5983831239999998,
+ "key_usage_usd": 50.781744947
 }
