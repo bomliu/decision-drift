@@ -1,17 +1,17 @@
 {
  "last_run": {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "run": "daily",
   "status": "ok",
-  "finished_at": "2026-12-02T10:44:16.209Z"
+  "finished_at": "2026-12-03T10:28:13.096Z"
  },
  "schedule": "daily at 10:17 UTC",
  "models": 41,
  "requests": 16275,
- "errors": 27,
+ "errors": 13,
  "models_with_errors": [
   "cloudflare/clairic"
  ],
- "run_cost_usd": 0.5983831239999998,
- "key_usage_usd": 50.781744947
+ "run_cost_usd": 0.5997100479999998,
+ "key_usage_usd": 51.620084403
 }
