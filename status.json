@@ -1,17 +1,18 @@
 {
  "last_run": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "run": "daily",
   "status": "ok",
-  "finished_at": "2026-12-03T10:28:13.096Z"
+  "finished_at": "2026-12-04T10:37:50.554Z"
  },
  "schedule": "daily at 10:17 UTC",
  "models": 41,
- "requests": 16275,
- "errors": 13,
+ "requests": 27937,
+ "errors": 85,
  "models_with_errors": [
+  "baseten/bison-1",
   "cloudflare/clairic"
  ],
- "run_cost_usd": 0.5997100479999998,
- "key_usage_usd": 51.620084403
+ "run_cost_usd": 1.1415740289999994,
+ "key_usage_usd": 52.994402165
 }
