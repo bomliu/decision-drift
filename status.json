@@ -1,19 +1,18 @@
 {
  "last_run": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "run": "daily",
   "status": "ok",
-  "finished_at": "2026-12-12T10:25:27.376Z"
+  "finished_at": "2026-12-13T10:37:03.439Z"
  },
  "schedule": "daily at 10:17 UTC",
  "models": 41,
- "requests": 16532,
- "errors": 42,
+ "requests": 15889,
+ "errors": 32,
  "models_with_errors": [
   "cloudflare/clairic",
-  "nace-ai/drex-v1.5",
   "togethercomputer/tev1-4b-experimental"
  ],
- "run_cost_usd": 0.7423550090000001,
- "key_usage_usd": 60.259818733
+ "run_cost_usd": 0.643943936,
+ "key_usage_usd": 61.158463013
 }
