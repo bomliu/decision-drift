@@ -1,20 +1,20 @@
 {
  "last_run": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "run": "daily",
   "status": "ok",
-  "finished_at": "2026-12-21T10:28:35.937Z"
+  "finished_at": "2026-12-22T11:17:57.363Z"
  },
  "schedule": "daily at 10:17 UTC",
- "models": 49,
- "requests": 17958,
- "errors": 59,
+ "models": 50,
+ "requests": 19385,
+ "errors": 58,
  "models_with_errors": [
   "cloudflare/clairic",
   "langchain/raven-1:free",
   "morph/prism",
   "togethercomputer/tev1-4b-experimental"
  ],
- "run_cost_usd": 0.717007614,
- "key_usage_usd": 69.789633667
+ "run_cost_usd": 0.7444189800000001,
+ "key_usage_usd": 70.821714511
 }
